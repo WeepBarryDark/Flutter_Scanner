@@ -1,0 +1,21 @@
+name: worx_companion
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  another_brother: ^2.2.4
+  flutter:
+    sdk: flutter
+  go_router: ^16.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
